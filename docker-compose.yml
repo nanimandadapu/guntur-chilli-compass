@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database for Guntur APMC historical and real-time records
+  db:
+    image: postgres:15-alpine
+    container_name: guntur_compass_db
+    restart: always
+    environment:
+      POSTGRES_USER: guntur_user
+      POSTGRES_PASSWORD: chilli_secure_pass_2026
+      POSTGRES_DB: guntur_chilli_mandi
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./schema.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U guntur_user -d guntur_chilli_mandi"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # FastAPI REST API & Web Application Server
+  api:
+    build: .
+    container_name: guntur_compass_api
+    restart: always
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://guntur_user:chilli_secure_pass_2026@db:5432/guntur_chilli_mandi
+      PORT: 8000
+    volumes:
+      - .:/app
+
+volumes:
+  pgdata:
+    driver: local

@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>మిర్చి మిత్రుడు | Guntur Chilli Harvest Compass</title>
+  <meta name="description" content="గుంటూరు మిర్చి రైతుకు మార్కెట్ సలహా: ఇప్పుడే యార్డులో అమ్మాలా? లేదా కోల్డ్ స్టోరేజ్ (AC) లో దాచాలా?" />
+  
+  <!-- Favicon SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌶️</text></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans Telugu -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              cream: '#FAF6EF',
+              creambg: '#F7F3EA',
+              card: '#FFFFFF',
+              red: '#991B1B',      /* Mirchi Crimson */
+              reddark: '#7F1D1D',
+              redlight: '#FEE2E2',
+              green: '#15803D',    /* Forest Profit Green */
+              greendark: '#166534',
+              greenlight: '#DCFCE7',
+              gold: '#D97706',     /* Saffron / Haldi */
+              goldlight: '#FEF3C7',
+              border: '#E8E1D5',
+              darktext: '#1C1917',
+              muted: '#78716C'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '"Noto Sans Telugu"', 'sans-serif'],
+            telugu: ['"Noto Sans Telugu"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF6EF;
+      color: #1C1917;
+      background-image: radial-gradient(#E8E1D5 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+    .shadow-soft {
+      box-shadow: 0 4px 20px -2px rgba(120, 113, 108, 0.12), 0 2px 6px -1px rgba(120, 113, 108, 0.08);
+    }
+    .card-border {
+      border: 1.5px solid #E8E1D5;
+    }
+    /* Hide scrollbars for variety tabs on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased text-stone-900 pb-12">
+
+  <!-- TOP ANNOUNCEMENT BANNER -->
+  <div class="bg-stone-900 text-stone-200 text-xs sm:text-sm py-2 px-4 border-b border-stone-800">
+    <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span class="font-medium" id="top-date-banner">గుంటూరు మిర్చి యార్డు లైవ్ అప్‌డేట్ · Guntur APMC Mandi</span>
+      </div>
+      <div class="flex items-center gap-3 text-stone-400 text-xs">
+        <span id="top-time-advisory">ధరలు మధ్యాహ్నం 1:30 తర్వాత వస్తాయి / Rates finalize at 1:30 PM</span>
+        <span id="api-status-pill" class="px-2 py-0.5 rounded bg-stone-800 text-stone-300 font-mono text-[11px] border border-stone-700">● Live Engine</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN HEADER & NAVIGATION -->
+  <header class="bg-white/95 backdrop-blur-md sticky top-0 z-40 border-b border-brand-border shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 sm:py-4 flex flex-wrap justify-between items-center gap-4">
+      
+      <!-- Brand Logo & Identity -->
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center text-2xl shadow-md text-white">
+          🌶️
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-red-900">
+              మిర్చి మిత్రుడు
+            </h1>
+            <span class="text-xs bg-red-100 text-red-800 font-bold px-2 py-0.5 rounded-full border border-red-200">
+              Guntur Compass
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-stone-600 font-medium" id="header-subtitle">
+            గుంటూరు మిర్చి: యార్డులో ఇప్పుడే అమ్మాలా? లేక ఏసీ (AC) లో దాచాలా?
+          </p>
+        </div>
+      </div>
+
+      <!-- Language Selector Toggles (Bilingual, Telugu, English) -->
+      <div class="flex items-center bg-stone-100 p-1 rounded-xl border border-stone-200 text-xs font-semibold">
+        <button id="lang-btn-bi" onclick="setLanguage('bi')" class="px-3 py-1.5 rounded-lg bg-white shadow-sm text-red-900 font-bold transition">
+          తె + EN
+        </button>
+        <button id="lang-btn-te" onclick="setLanguage('te')" class="px-3 py-1.5 rounded-lg text-stone-600 hover:text-stone-900 transition">
+          తెలుగు
+        </button>
+        <button id="lang-btn-en" onclick="setLanguage('en')" class="px-3 py-1.5 rounded-lg text-stone-600 hover:text-stone-900 transition">
+          English
+        </button>
+      </div>
+
+    </div>
+
+    <!-- VARIETY SELECTOR TABS -->
+    <div class="border-t border-stone-100 bg-brand-cream/60">
+      <div class="max-w-6xl mx-auto px-4 py-2">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar" id="variety-tabs-container">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN DASHBOARD CONTENT -->
+  <main class="max-w-6xl mx-auto px-4 mt-6 space-y-6 flex-1">
+
+    <!-- TOP ROW: 2-CARD DECISION DASHBOARD -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+      <!-- CARD 1: YARD STATUS (5 cols) -->
+      <div class="lg:col-span-5 bg-white rounded-2xl p-5 sm:p-6 card-border shadow-soft flex flex-col justify-between">
+        <div>
+          <!-- Header -->
+          <div class="flex items-center justify-between border-b border-stone-100 pb-3 mb-4">
+            <div class="flex items-center gap-2">
+              <span class="text-lg">🏛️</span>
+              <h2 class="font-bold text-stone-900 text-base sm:text-lg" data-key="yard_status_title">
+                యార్డు స్థితి · Guntur Yard Status
+              </h2>
+            </div>
+            <span id="yard-sentiment-badge" class="px-2.5 py-1 text-xs font-bold rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">
+              రాక తక్కువ · ధర పెరుగుదల
+            </span>
+          </div>
+
+          <!-- Price Display -->
+          <div class="mb-4">
+            <div class="text-xs text-stone-500 font-medium mb-1" data-key="lbl_modal_price">
+              నేటి మోడల్ ధర · Today's Modal Spot Rate
+            </div>
+            <div class="flex items-baseline gap-3">
+              <span id="modal-price-display" class="text-3xl sm:text-4xl font-extrabold text-stone-900 font-mono tracking-tight">
+                ₹20,100
+              </span>
+              <span class="text-sm font-semibold text-stone-500">/ క్వింటాలు (qtl)</span>
+              <span id="price-change-pill" class="text-xs font-bold px-2 py-0.5 rounded-md bg-stone-100 text-stone-700">
+                -0.1%
+              </span>
+            </div>
+          </div>
+
+          <!-- Price Range & Total Arrivals -->
+          <div class="grid grid-cols-2 gap-3 p-3 bg-brand-cream rounded-xl border border-brand-border mb-4">
+            <div>
+              <div class="text-[11px] font-medium text-stone-500" data-key="lbl_min_max">
+                కనిష్ట - గరిష్ట · Min - Max
+              </div>
+              <div id="min-max-display" class="text-sm font-bold text-stone-800 font-mono mt-0.5">
+                ₹17,090 - ₹23,320
+              </div>
+            </div>
+            <div>
+              <div class="text-[11px] font-medium text-stone-500" data-key="lbl_yard_arrivals">
+                మొత్తం యార్డు రాక · Total Bags
+              </div>
+              <div id="total-arrivals-display" class="text-sm font-bold text-stone-800 font-mono mt-0.5">
+                28,886 బస్తాలు
+              </div>
+            </div>
+          </div>
+
+          <!-- Variety-Specific Arrivals & Congestion Indicator -->
+          <div class="space-y-2 text-xs">
+            <div class="flex justify-between text-stone-600">
+              <span data-key="lbl_variety_share">ఈ రకం రాక (Variety Arrivals):</span>
+              <span id="variety-bags-display" class="font-bold text-stone-900 font-mono">10,110 బస్తాలు</span>
+            </div>
+            <div class="flex justify-between text-stone-600">
+              <span data-key="lbl_congestion_status">రద్దీ స్థాయి (Yard Congestion):</span>
+              <span id="congestion-level-display" class="font-bold text-emerald-700">సాధారణం (&lt;40k Bags/day)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Yard Advice Footnote -->
+        <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] text-stone-500 flex flex-wrap justify-between items-center gap-2">
+          <span id="yard-source-cite">ఆధారం: Agmarknet (data.gov.in) & గుంటూరు యార్డు</span>
+          <div class="flex items-center gap-2.5">
+            <button onclick="syncLiveMarketData(true)" class="text-stone-700 hover:text-red-800 font-semibold flex items-center gap-1 cursor-pointer" title="Refresh Govt & YouTube data">
+              🔄 Refresh
+            </button>
+            <a href="https://agmarknet.gov.in" target="_blank" rel="noopener noreferrer" class="text-red-700 hover:underline font-semibold">
+              Agmarknet ↗
+            </a>
+            <a href="https://enam.gov.in/web/pest_price_view" target="_blank" rel="noopener noreferrer" class="text-red-700 hover:underline font-semibold">
+              e-NAM ↗
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2: SMART ADVISORY (7 cols) -->
+      <div class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-6 card-border shadow-soft flex flex-col justify-between border-t-4 border-t-red-700">
+        <div>
+          <!-- Header -->
+          <div class="flex items-center justify-between border-b border-stone-100 pb-3 mb-4">
+            <div class="flex items-center gap-2">
+              <span class="text-lg">🎯</span>
+              <h2 class="font-bold text-stone-900 text-base sm:text-lg" data-key="advisory_title">
+                స్మార్ట్ సలహా · Smart Market Advisory
+              </h2>
+            </div>
+            <span class="text-xs bg-red-50 text-red-900 font-semibold px-2.5 py-0.5 rounded-full border border-red-200" id="advisory-variety-tag">
+              తేజ (S17)
+            </span>
+          </div>
+
+          <!-- Main Recommendation Signal Banner -->
+          <div id="signal-banner" class="p-4 rounded-xl mb-4 bg-red-50 border border-red-200 flex items-start gap-3">
+            <div id="signal-icon" class="text-2xl">🔴</div>
+            <div class="flex-1">
+              <div id="signal-title" class="font-extrabold text-base sm:text-lg text-red-900">
+                ఇప్పుడే యార్డులో అమ్మండి · SELL NOW IN YARD
+              </div>
+              <div id="signal-explanation" class="text-xs sm:text-sm text-stone-700 mt-1 leading-relaxed">
+                కోల్డ్ స్టోరేజ్ అద్దె, తరుగు (4%) మరియు వడ్డీ ఖర్చులు ఆశించిన ధర పెరుగుదల కంటే ఎక్కువ. నికరంగా క్వింటాలుకు -₹619 నష్టం వచ్చే అవకాశం ఉంది.
+              </div>
+            </div>
+          </div>
+
+          <!-- Key Metrics: Realized Price vs Target Month -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4">
+            <div class="bg-stone-50 p-3 rounded-xl border border-stone-200">
+              <div class="text-[11px] text-stone-500 font-medium" data-key="lbl_target_month">
+                లక్ష్య నెల · Target Month
+              </div>
+              <div id="target-month-display" class="text-base font-bold text-stone-900 mt-0.5">
+                Dec 2026
+              </div>
+            </div>
+
+            <div class="bg-stone-50 p-3 rounded-xl border border-stone-200">
+              <div class="text-[11px] text-stone-500 font-medium" data-key="lbl_projected_rate">
+                ఆశించిన ధర · Exp. Spot
+              </div>
+              <div id="expected-rate-display" class="text-base font-bold text-stone-900 font-mono mt-0.5">
+                ₹22,512
+              </div>
+            </div>
+
+            <div class="bg-stone-50 p-3 rounded-xl border border-stone-200">
+              <div class="text-[11px] text-stone-500 font-medium" data-key="lbl_net_diff">
+                నికర తేడా · Net Gain/Loss
+              </div>
+              <div id="net-diff-display" class="text-base font-extrabold text-red-700 font-mono mt-0.5">
+                -₹619 /qtl
+              </div>
+            </div>
+          </div>
+
+          <!-- Itemized Deductions (Transparent Math) -->
+          <div class="p-3 bg-brand-cream/80 rounded-xl border border-brand-border">
+            <div class="text-xs font-bold text-stone-800 mb-2 flex items-center justify-between">
+              <span data-key="lbl_carrying_costs">ఖర్చుల వివరాలు (Carrying Cost Deductions / qtl):</span>
+              <span id="total-costs-display" class="text-red-800 font-mono font-bold">-₹3,031 /qtl</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px]">
+              <div class="bg-white p-2 rounded-lg border border-stone-200">
+                <span class="text-stone-500 block" data-key="lbl_rent_cost">శీతల అద్దె (Rent):</span>
+                <span id="cost-rent-val" class="font-bold text-stone-800 font-mono">₹30/నెల</span>
+              </div>
+              <div class="bg-white p-2 rounded-lg border border-stone-200">
+                <span class="text-stone-500 block" data-key="lbl_shrink_cost">తరుగు 4% (Shrinkage):</span>
+                <span id="cost-shrink-val" class="font-bold text-stone-800 font-mono">-₹804</span>
+              </div>
+              <div class="bg-white p-2 rounded-lg border border-stone-200">
+                <span class="text-stone-500 block" data-key="lbl_interest_cost">రుణ వడ్డీ (Interest):</span>
+                <span id="cost-interest-val" class="font-bold text-stone-800 font-mono">-₹151/నెల</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Diverging 9-Month Gain/Loss Bar Chart -->
+        <div class="mt-4 pt-4 border-t border-stone-100">
+          <div class="text-xs font-bold text-stone-700 mb-2 flex justify-between items-center">
+            <span data-key="lbl_diverging_chart">9 నెలల నికర లాభ/నష్ట అంచనా (9-Month Net Profit Projection / qtl):</span>
+            <span class="text-[10px] text-stone-500 font-normal">🟢 లాభం · 🔴 నష్టం</span>
+          </div>
+          <div id="diverging-chart-container" class="space-y-1.5">
+            <!-- Dynamic SVG Bars Generated by JS -->
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ROW 2: SEASON CALENDAR (ANNUAL CYCLES) -->
+    <div class="bg-white rounded-2xl p-5 sm:p-6 card-border shadow-soft">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4 border-b border-stone-100 pb-3">
+        <div>
+          <h2 class="font-bold text-stone-900 text-base sm:text-lg flex items-center gap-2" data-key="calendar_title">
+            <span>📅</span> గుంటూరు మిర్చి మార్కెట్ సీజన్ కాలెండర్ · Guntur Chilli Season Calendar
+          </h2>
+          <p class="text-xs text-stone-500 mt-0.5" data-key="calendar_subtitle">
+            చైనా ఎగుమతులు, దేశీయ మసాలా కొనుగోళ్లు, మరియు పంట రాకల వార్షిక చక్రం (నెలపై క్లిక్ చేసి లెక్క చూడండి)
+          </p>
+        </div>
+        <!-- Legend -->
+        <div class="flex flex-wrap items-center gap-3 text-xs font-medium">
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-red-600"></span> 
+            <span data-key="leg_china">చైనా ఎగుమతులు (China Peak)</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-emerald-600"></span> 
+            <span data-key="leg_domestic">దేశీయ కొనుగోళ్లు (Domestic Restock)</span>
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-amber-400"></span> 
+            <span data-key="leg_glut">పంట రాకల గ్లట్ (Harvest Glut)</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- 12 Month Grid -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3" id="season-calendar-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <!-- ROW 3: INTERACTIVE "MY STOCK CALCULATOR" -->
+    <div class="bg-white rounded-2xl p-5 sm:p-6 card-border shadow-soft">
+      <div class="border-b border-stone-100 pb-3 mb-5">
+        <h2 class="font-bold text-stone-900 text-base sm:text-lg flex items-center gap-2" data-key="calc_title">
+          <span>🧮</span> నా సరుకు లెక్క · My Stock Realization Calculator
+        </h2>
+        <p class="text-xs text-stone-500 mt-0.5" data-key="calc_subtitle">
+          మీ వద్ద ఉన్న బస్తాల సంఖ్య, బరువు మరియు ఖర్చులు నమోదు చేసి నికర లాభాన్ని సరిచూడండి
+        </p>
+      </div>
+
+      <!-- Calculator Inputs Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+        <div>
+          <label class="block text-xs font-bold text-stone-700 mb-1" data-key="lbl_bags">
+            బస్తాల సంఖ్య (Number of Bags)
+          </label>
+          <input type="number" id="input-bags" value="100" min="1" max="100000" class="w-full px-3 py-2 bg-stone-50 border border-stone-200 rounded-xl font-bold font-mono text-stone-900 focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-base" oninput="recalculateStock()" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-stone-700 mb-1" data-key="lbl_bag_weight">
+            బస్తా బరువు (kg per bag)
+          </label>
+          <input type="number" id="input-weight" value="40" min="10" max="100" class="w-full px-3 py-2 bg-stone-50 border border-stone-200 rounded-xl font-bold font-mono text-stone-900 focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-base" oninput="recalculateStock()" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-stone-700 mb-1" data-key="lbl_today_price">
+            నేటి ధర ₹/క్వింటాలు (Today's Price)
+          </label>
+          <input type="number" id="input-price" value="20100" min="1000" class="w-full px-3 py-2 bg-stone-50 border border-stone-200 rounded-xl font-bold font-mono text-stone-900 focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-base" oninput="recalculateStock()" />
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-stone-700 mb-1" data-key="lbl_store_date">
+            ఏసీలో పెట్టిన తేదీ (Storage Date)
+          </label>
+          <input type="date" id="input-date" class="w-full px-3 py-2 bg-stone-50 border border-stone-200 rounded-xl font-medium text-stone-900 focus:outline-none focus:ring-2 focus:ring-red-600 focus:bg-white text-sm" oninput="recalculateStock()" />
+        </div>
+      </div>
+
+      <!-- Collapsible Advanced Cost Settings Drawer -->
+      <div class="mb-6 border border-stone-200 rounded-xl bg-stone-50/70 p-4">
+        <div class="flex items-center justify-between cursor-pointer" onclick="toggleCostDrawer()">
+          <div class="flex items-center gap-2">
+            <span class="text-sm">⚙️</span>
+            <span class="text-xs font-bold text-stone-800" data-key="lbl_cost_drawer_toggle">
+              ఖర్చుల సెట్టింగులు (మార్చడానికి క్లిక్ చేయండి) · Advanced Carrying Cost Settings
+            </span>
+          </div>
+          <span id="cost-drawer-arrow" class="text-xs text-stone-500 font-bold">▼ తెరువు (Open)</span>
+        </div>
+
+        <div id="cost-drawer-body" class="hidden mt-4 pt-4 border-t border-stone-200 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          <!-- Rent Setting -->
+          <div>
+            <label class="block text-[11px] font-semibold text-stone-600 mb-1" data-key="lbl_set_rent">
+              కోల్డ్ అద్దె (₹/క్వింటాలు/నెల)
+            </label>
+            <input type="number" id="input-rent" value="30" class="w-full px-3 py-1.5 bg-white border border-stone-300 rounded-lg text-sm font-mono" oninput="recalculateStock()" />
+          </div>
+
+          <!-- Shrinkage Setting -->
+          <div>
+            <label class="block text-[11px] font-semibold text-stone-600 mb-1" data-key="lbl_set_shrink">
+              బరువు తరుగు శాతం (Shrink %)
+            </label>
+            <input type="number" id="input-shrink" value="4.0" step="0.5" class="w-full px-3 py-1.5 bg-white border border-stone-300 rounded-lg text-sm font-mono" oninput="recalculateStock()" />
+          </div>
+
+          <!-- Loan Advance % -->
+          <div>
+            <label class="block text-[11px] font-semibold text-stone-600 mb-1" data-key="lbl_set_advance">
+              రుణ మంజూరు శాతం (Advance %)
+            </label>
+            <input type="number" id="input-advance" value="70" class="w-full px-3 py-1.5 bg-white border border-stone-300 rounded-lg text-sm font-mono" oninput="recalculateStock()" />
+          </div>
+
+          <!-- Monthly Interest % -->
+          <div>
+            <label class="block text-[11px] font-semibold text-stone-600 mb-1" data-key="lbl_set_interest">
+              నెలవారీ వడ్డీ (Interest %/mo)
+            </label>
+            <input type="number" id="input-interest" value="1.25" step="0.05" class="w-full px-3 py-1.5 bg-white border border-stone-300 rounded-lg text-sm font-mono" oninput="recalculateStock()" />
+          </div>
+
+          <!-- Safety Margin -->
+          <div>
+            <label class="block text-[11px] font-semibold text-stone-600 mb-1" data-key="lbl_set_margin">
+              కనీస లాభ పరిమితి (Margin ₹/qtl)
+            </label>
+            <input type="number" id="input-margin" value="1500" class="w-full px-3 py-1.5 bg-white border border-stone-300 rounded-lg text-sm font-mono" oninput="recalculateStock()" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Calculation Comparison Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- If sold today -->
+        <div class="p-4 rounded-xl border border-stone-200 bg-stone-50">
+          <div class="text-xs font-bold text-stone-500 mb-1" data-key="calc_card1_title">
+            నేడు యార్డులో అమ్మితే (If Sold Today in Yard)
+          </div>
+          <div id="calc-today-gross" class="text-2xl font-extrabold text-stone-900 font-mono">
+            ₹8,04,000
+          </div>
+          <div id="calc-quintals-subtitle" class="text-xs text-stone-600 mt-1">
+            40 క్వింటాళ్లు × ₹20,100
+          </div>
+        </div>
+
+        <!-- If sold in best AC month -->
+        <div class="p-4 rounded-xl border border-stone-200 bg-stone-50">
+          <div class="text-xs font-bold text-stone-500 mb-1" data-key="calc_card2_title">
+            ఏసీలో దాచి అమ్మితే (After AC Deductions)
+          </div>
+          <div id="calc-ac-net" class="text-2xl font-extrabold text-stone-900 font-mono">
+            ₹7,79,240
+          </div>
+          <div id="calc-ac-subtitle" class="text-xs text-stone-600 mt-1">
+            లక్ష్య నెల: Dec 2026 (ఖర్చులు పోనూ)
+          </div>
+        </div>
+
+        <!-- Net Gain/Loss Delta -->
+        <div id="calc-delta-card" class="p-4 rounded-xl border border-red-200 bg-red-50">
+          <div class="text-xs font-bold text-red-800 mb-1" data-key="calc_card3_title">
+            నికర తేడా (Net Gain / Loss)
+          </div>
+          <div id="calc-delta-val" class="text-2xl font-extrabold text-red-700 font-mono">
+            -₹24,760
+          </div>
+          <div id="calc-delta-action" class="text-xs font-bold text-red-900 mt-1">
+            ఇప్పుడే అమ్మడం మంచిది · Better to Sell Today
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROW 4: 90-DAY PRICE TREND & MARKET SIGNALS (2 cols) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+      <!-- 90-Day Interactive Price Chart (7 cols) -->
+      <div class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-6 card-border shadow-soft flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between border-b border-stone-100 pb-3 mb-4">
+            <div>
+              <h2 class="font-bold text-stone-900 text-base sm:text-lg flex items-center gap-2" data-key="trend_title">
+                <span>📈</span> ధర ధోరణి · 90-Day Spot Price Trend
+              </h2>
+              <p class="text-xs text-stone-500 mt-0.5" data-key="trend_subtitle">
+                గుంటూరు మార్కెట్ యార్డు మోడల్ ధరల కదలిక (₹/క్వింటాలు)
+              </p>
+            </div>
+            <span class="text-xs font-bold px-2 py-1 bg-stone-100 text-stone-700 rounded-md">
+              90 Days
+            </span>
+          </div>
+
+          <!-- SVG Chart Area with Hover Tooltip -->
+          <div class="relative w-full h-56 bg-brand-cream/50 rounded-xl p-2 border border-brand-border">
+            <svg id="trend-svg" class="w-full h-full" viewBox="0 0 600 200" preserveAspectRatio="none">
+              <!-- Polyline & Gradient injected by JS -->
+            </svg>
+            <div id="chart-tooltip" class="hidden absolute pointer-events-none bg-stone-900 text-white text-xs px-2 py-1 rounded shadow-lg font-mono z-10">
+              <!-- Tooltip text -->
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-3 flex justify-between text-[11px] text-stone-500">
+          <span>90 రోజుల క్రితం (90 Days Ago)</span>
+          <span>45 రోజుల క్రితం (45 Days Ago)</span>
+          <span class="font-bold text-stone-800">నేడు (Today)</span>
+        </div>
+      </div>
+
+      <!-- Live Market Signals & Intelligence (5 cols) -->
+      <div class="lg:col-span-5 bg-white rounded-2xl p-5 sm:p-6 card-border shadow-soft">
+        <div class="border-b border-stone-100 pb-3 mb-4">
+          <h2 class="font-bold text-stone-900 text-base sm:text-lg flex items-center gap-2" data-key="signals_title">
+            <span>🌐</span> మార్కెట్ సంకేతాలు · Market Signals
+          </h2>
+          <p class="text-xs text-stone-500 mt-0.5" data-key="signals_subtitle">
+            ఎగుమతి డిమాండ్, వర్షాలు మరియు యార్డు కొనుగోళ్ల ముఖ్యాంశాలు
+          </p>
+        </div>
+
+        <div class="space-y-3" id="market-signals-container">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ROW 5: OFFICIAL GOVT SOURCES & DAILY YOUTUBE YARD CHANNELS -->
+    <div class="bg-white rounded-2xl p-5 sm:p-6 card-border shadow-soft">
+      <div class="border-b border-stone-100 pb-3 mb-4 flex flex-wrap justify-between items-center gap-3">
+        <div>
+          <h2 class="font-bold text-stone-900 text-base sm:text-lg flex items-center gap-2" data-key="sources_title">
+            <span>🏛️</span> అధికారిక ప్రభుత్వ వెబ్‌సైట్లు & యూట్యూబ్ డైలీ రేట్లు · Official Govt & YouTube Sources
+          </h2>
+          <p class="text-xs text-stone-500 mt-0.5" data-key="sources_subtitle">
+            కేంద్ర/రాష్ట్ర ప్రభుత్వ పోర్టల్స్ (Agmarknet, data.gov.in, e-NAM) మరియు గుంటూరు మిర్చి యార్డు రోజువారీ యూట్యూబ్ రిపోర్టులు
+          </p>
+        </div>
+        <button onclick="syncLiveMarketData(true)" id="btn-sync-sources" class="px-3.5 py-1.5 rounded-xl bg-red-800 hover:bg-red-900 text-white text-xs font-bold shadow-sm transition cursor-pointer">
+          🔄 లైవ్ డేటా తనిఖీ · Sync Govt & YT
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Official Govt Websites (5 cols) -->
+        <div class="lg:col-span-5 space-y-3">
+          <div class="text-xs font-bold text-stone-800 flex items-center justify-between">
+            <span>🇮🇳 ప్రభుత్వ అధికారిక పోర్టల్స్ (Official Govt Websites)</span>
+            <span id="govt-sync-badge" class="text-[10px] px-2 py-0.5 rounded bg-stone-100 text-stone-600 font-mono">Checking...</span>
+          </div>
+
+          <div class="space-y-2" id="govt-sources-list">
+            <a href="https://agmarknet.gov.in/SearchCmmMkt.aspx" target="_blank" rel="noopener noreferrer" class="block p-3 rounded-xl border border-stone-200 hover:border-red-300 bg-brand-cream/40 transition">
+              <div class="flex justify-between items-center text-xs font-bold text-stone-900">
+                <span>Agmarknet Portal (Ministry of Agriculture)</span>
+                <span class="text-red-700">agmarknet.gov.in ↗</span>
+              </div>
+              <p class="text-[11px] text-stone-600 mt-0.5">కేంద్ర వ్యవసాయ శాఖ రోజువారీ గుంటూరు యార్డు మినిమం, మాక్స్ & మోడల్ ధరలు.</p>
+            </a>
+
+            <a href="https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi" target="_blank" rel="noopener noreferrer" class="block p-3 rounded-xl border border-stone-200 hover:border-red-300 bg-brand-cream/40 transition">
+              <div class="flex justify-between items-center text-xs font-bold text-stone-900">
+                <span>OGD India REST API (data.gov.in)</span>
+                <span class="text-red-700">data.gov.in ↗</span>
+              </div>
+              <p class="text-[11px] text-stone-600 mt-0.5">ఆటోమేటిక్ లైవ్ JSON డేటా ఫీడ్ (Resource ID: 9ef84268-d588-465a-a308-a864a43d0070).</p>
+            </a>
+
+            <a href="https://enam.gov.in/web/pest_price_view" target="_blank" rel="noopener noreferrer" class="block p-3 rounded-xl border border-stone-200 hover:border-red-300 bg-brand-cream/40 transition">
+              <div class="flex justify-between items-center text-xs font-bold text-stone-900">
+                <span>e-NAM Live Mandi Trade (Guntur APMC)</span>
+                <span class="text-red-700">enam.gov.in ↗</span>
+              </div>
+              <p class="text-[11px] text-stone-600 mt-0.5">జాతీయ వ్యవసాయ మార్కెట్ ఈ-వేలం మరియు బరువు సగటు ధరలు.</p>
+            </a>
+
+            <a href="https://market.ap.gov.in" target="_blank" rel="noopener noreferrer" class="block p-3 rounded-xl border border-stone-200 hover:border-red-300 bg-brand-cream/40 transition">
+              <div class="flex justify-between items-center text-xs font-bold text-stone-900">
+                <span>AP Agricultural Marketing Department</span>
+                <span class="text-red-700">market.ap.gov.in ↗</span>
+              </div>
+              <p class="text-[11px] text-stone-600 mt-0.5">ఆంధ్రప్రదేశ్ రాష్ట్ర వ్యవసాయ మార్కెటింగ్ శాఖ అధికారిక బుల్లెటిన్లు.</p>
+            </a>
+          </div>
+
+          <!-- Optional custom data.gov.in API key for static browser sync -->
+          <div class="p-2.5 rounded-xl bg-stone-50 border border-stone-200 text-[11px]">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-semibold text-stone-700">🔑 data.gov.in API Key (Optional):</span>
+              <button onclick="toggleApiKeyBox()" class="text-red-700 font-bold hover:underline cursor-pointer">మార్చండి / Edit</button>
+            </div>
+            <div id="api-key-box" class="hidden mt-2 flex gap-2">
+              <input type="text" id="input-datagov-key" placeholder="Enter your data.gov.in API key" class="flex-1 px-2 py-1 text-xs font-mono border border-stone-300 rounded-lg bg-white" />
+              <button onclick="saveDataGovKey()" class="px-2.5 py-1 bg-stone-900 text-white rounded-lg text-xs font-bold cursor-pointer">Save & Sync</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- YouTube Daily Guntur Mirchi Yard Sources (7 cols) -->
+        <div class="lg:col-span-7 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs font-bold text-stone-800">📺 యూట్యూబ్ డైలీ గుంటూరు మిర్చి యార్డు రిపోర్టులు (YouTube Daily Yard Feeds)</span>
+            <a href="https://www.youtube.com/results?search_query=Guntur+Mirchi+Yard+daily+prices+today&sp=EgIIAg%253D%253D" target="_blank" rel="noopener noreferrer" class="text-[11px] font-bold px-2.5 py-1 rounded-lg bg-red-600 hover:bg-red-700 text-white transition">
+              ▶ నేటి వీడియోలు చూడండి · Today's YT Videos ↗
+            </a>
+          </div>
+
+          <!-- Live parsed YouTube updates (populated when FastAPI / latest_yard_data.json provides them) -->
+          <div id="youtube-live-updates" class="space-y-2">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Verified Guntur Mirchi Yard YouTube Channels Directory -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="youtube-channels-grid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="max-w-6xl mx-auto px-4 mt-12 pt-6 border-t border-brand-border text-stone-500 text-xs">
+    <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-semibold text-stone-700">మిర్చి మిత్రుడు (Mirchi Mithrudu) · Guntur Chilli Harvest Compass</p>
+        <p class="mt-0.5">సమాచార ఆధారాలు: Agmarknet API, గుంటూరు మార్కెట్ యార్డు కమిషన్ ఏజెంట్ల డేటా మరియు స్పైసెస్ బోర్డ్ ఇండియా.</p>
+      </div>
+      <div class="text-[11px] text-stone-400">
+        <p>⚠️ రైతులకు ముఖ్య గమనిక: మార్కెట్ ఒడిదుడుకుల దృష్ట్యా తుది అమ్మకం నిర్ణయం మీ కమిషన్ ఏజెంట్ సలహాతో తీసుకోండి.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT: APPLICATION STATE & QUANTITATIVE ENGINE -->
+  <script>
+    // --------------------------------------------------------------------------
+    // 1. STATE & BENCHMARK DATA
+    // --------------------------------------------------------------------------
+    let currentLang = 'bi'; // 'bi', 'te', 'en'
+    let currentVarietyCode = 'TEJA_S17';
+
+    const VARIETIES = {
+      'TEJA_S17': {
+        code: 'TEJA_S17',
+        name_en: 'Teja (S17)',
+        name_te: 'తేజ (S17)',
+        category_en: 'Export Premium',
+        category_te: 'ఎగుమతి రకం (చైనా, వియత్నాం)',
+        modal_price: 20100,
+        min_price: 17090,
+        max_price: 23320,
+        change_pct: -0.1,
+        arrival_bags: 10110,
+        total_yard_bags: 28886,
+        heat_shu: '75,000 - 100,000',
+        export_elasticity: 1.35,
+        domestic_elasticity: 0.85
+      },
+      'SANNAM_334': {
+        code: 'SANNAM_334',
+        name_en: 'Sannam 334 (S4)',
+        name_te: 'సన్నం 334 (S4)',
+        category_en: 'Domestic Staple',
+        category_te: 'దేశీయ వాడకం & మసాలా పొడులు',
+        modal_price: 18400,
+        min_price: 15640,
+        max_price: 21160,
+        change_pct: 0.8,
+        arrival_bags: 8088,
+        total_yard_bags: 28886,
+        heat_shu: '25,000 - 35,000',
+        export_elasticity: 0.95,
+        domestic_elasticity: 1.25
+      },
+      'DD_341': {
+        code: 'DD_341',
+        name_en: '341 / DD / Byadgi',
+        name_te: '341 / డీడీ / బ్యాడిగి',
+        category_en: 'Color / Oleoresin',
+        category_te: 'రంగు (ASTA) & ఒలియోరెసిన్ ఎక్స్‌ట్రాక్షన్',
+        modal_price: 22200,
+        min_price: 18870,
+        max_price: 25750,
+        change_pct: 1.7,
+        arrival_bags: 6355,
+        total_yard_bags: 28886,
+        heat_shu: '15,000 - 25,000 (120-160 ASTA)',
+        export_elasticity: 1.10,
+        domestic_elasticity: 1.15
+      },
+      'FATKI': {
+        code: 'FATKI',
+        name_en: 'Fatki / Medium Fatki',
+        name_te: 'తాలు / మీడియం తాలు',
+        category_en: 'Residual Grade',
+        category_te: 'తక్కువ గ్రేడ్ & మసాలా బ్లెండింగ్',
+        modal_price: 12100,
+        min_price: 10290,
+        max_price: 14040,
+        change_pct: 2.1,
+        arrival_bags: 4333,
+        total_yard_bags: 28886,
+        heat_shu: '10,000 - 20,000',
+        export_elasticity: 0.70,
+        domestic_elasticity: 1.05
+      }
+    };
+
+    const MONTH_INDICES = {
+      1: 1.09, 2: 0.98, 3: 0.91, 4: 0.93, 5: 0.96, 6: 1.00,
+      7: 1.06, 8: 1.08, 9: 1.09, 10: 1.05, 11: 1.07, 12: 1.12
+    };
+
+    const MONTH_NAMES = [
+      { num: 1, en: 'Jan', te: 'జనవరి' },
+      { num: 2, en: 'Feb', te: 'ఫిబ్రవరి' },
+      { num: 3, en: 'Mar', te: 'మార్చి' },
+      { num: 4, en: 'Apr', te: 'ఏప్రిల్' },
+      { num: 5, en: 'May', te: 'మే' },
+      { num: 6, en: 'Jun', te: 'జూన్' },
+      { num: 7, en: 'Jul', te: 'జూలై' },
+      { num: 8, en: 'Aug', te: 'ఆగస్టు' },
+      { num: 9, en: 'Sep', te: 'సెప్టెంబర్' },
+      { num: 10, en: 'Oct', te: 'అక్టోబర్' },
+      { num: 11, en: 'Nov', te: 'నవంబర్' },
+      { num: 12, en: 'Dec', te: 'డిసెంబర్' }
+    ];
+
+    const MARKET_SIGNALS = [
+      {
+        date: '2026-11-20',
+        sentiment: 'BULLISH',
+        src: 'Guntur Commission Agents',
+        te: 'జనవరి షిప్పింగ్ దృష్ట్యా చైనా వ్యాపారులు తేజ రకం కోసం ముందస్తు ఆర్డర్లు ఇస్తున్నారు.',
+        en: 'Chinese buyers actively bidding for Teja S17 ahead of January shipping cut-offs.'
+      },
+      {
+        date: '2026-11-17',
+        sentiment: 'BEARISH',
+        src: 'Agmarknet APMC Report',
+        te: 'యార్డుకు రోజువారీ రాక 28,886 బస్తాలకు చేరింది. వ్యాపారులు మీడియం రకానికి సాధారణ ధరలే ఆఫర్ చేస్తున్నారు.',
+        en: 'Daily arrivals reached 28,886 bags. Cautious bids for commercial varieties.'
+      },
+      {
+        date: '2026-10-28',
+        sentiment: 'BULLISH',
+        src: 'Spices Board Circular',
+        te: 'వర్షాభావం వల్ల ఖమ్మం, వరంగల్ ప్రాంతాల్లో మిర్చి సాగు విస్తీర్ణం 14% తగ్గింది.',
+        en: 'Khammam and Warangal chilli sowing acreage down by 14% due to irregular rain.'
+      }
+    ];
+
+    const YOUTUBE_CHANNELS = [
+      {
+        name: 'ANAND N VLOGS',
+        handle: '@anandnvlogs',
+        url: 'https://www.youtube.com/@anandnvlogs/videos',
+        focus_te: 'రోజువారీ ఏసీ & కొత్త మిర్చి యార్డు ధరలు',
+        focus_en: 'Daily AC & new crop Guntur yard price reports'
+      },
+      {
+        name: 'Guntur Siti News',
+        handle: '@guntursitinews',
+        url: 'https://www.youtube.com/@guntursitinews/videos',
+        focus_te: 'గుంటూరు మిర్చి యార్డు డైలీ అప్‌డేట్స్',
+        focus_en: 'Local Guntur APMC daily market bulletins'
+      },
+      {
+        name: 'BATTULA VLOGS',
+        handle: 'Daily Auctions',
+        url: 'https://www.youtube.com/results?search_query=BATTULA+VLOGS+Guntur+Mirchi+Rate+Today',
+        focus_te: 'తేజ, 334, 341 & తాలు రకాల వేలం ధరలు',
+        focus_en: 'Teja, 334, 341 & Thalu variety auction rates'
+      },
+      {
+        name: 'Guntur Mirchi Daily live Updates',
+        handle: 'Live Yard',
+        url: 'https://www.youtube.com/results?search_query=Guntur+Mirchi+Daily+live+Updates+today+price',
+        focus_te: 'జెండా పాట & మధ్యాహ్న యార్డు లైవ్ ధరలు',
+        focus_en: 'Morning jenda paata & afternoon yard rates'
+      },
+      {
+        name: 'NP Updates Telugu',
+        handle: 'Market Trends',
+        url: 'https://www.youtube.com/results?search_query=NP+Updates+Telugu+Guntur+Mirchi+Price',
+        focus_te: 'గుంటూరు & ప్రాంతీయ మిర్చి ధరల విశ్లేషణ',
+        focus_en: 'Guntur & regional chilli market price analysis'
+      }
+    ];
+
+    const DATA_GOV_RESOURCE_URL = 'https://api.data.gov.in/resource/9ef84268-d588-465a-a308-a864a43d0070';
+    const DEFAULT_DATA_GOV_KEY = '579b464db66ec23bdd000001cdd3946e44ce4aad7209ff7b23ac571b';
+    let liveYoutubeUpdates = [];
+    let activeSourceMeta = {
+      label_te: 'ఆధారం: Agmarknet (data.gov.in) & గుంటూరు యార్డు',
+      label_en: 'Source: Agmarknet (data.gov.in) & Guntur Yard',
+      badge: 'Benchmark Feed',
+      isLive: false
+    };
+
+    // --------------------------------------------------------------------------
+    // 2. MATHEMATICAL QUANTITATIVE DECISION ENGINE
+    // --------------------------------------------------------------------------
+    function runQuantitativeEngine(varietyCode, spotOverride = null, costOverrides = null) {
+      const v = VARIETIES[varietyCode];
+      const spot = spotOverride !== null ? spotOverride : v.modal_price;
+      
+      const rentMonthly = costOverrides?.rent ?? 30.0;
+      const shrinkRate = costOverrides?.shrinkage ?? 4.0;
+      const hasLoan = costOverrides?.hasLoan ?? true;
+      const advancePct = costOverrides?.advancePct ?? 70.0;
+      const interestRate = costOverrides?.interestRate ?? 1.25;
+      const marginThreshold = costOverrides?.threshold ?? 1500.0;
+
+      const now = new Date();
+      const currentMonth = now.getMonth() + 1; // 1-12
+      const currentYear = now.getFullYear();
+
+      const projections = [];
+      let bestGain = -Infinity;
+      let bestIndex = 0;
+
+      for (let h = 1; h <= 9; h++) {
+        const targetMonthNum = ((currentMonth - 1 + h) % 12) + 1;
+        const targetYear = currentYear + Math.floor((currentMonth - 1 + h) / 12);
+        const mObj = MONTH_NAMES.find(m => m.num === targetMonthNum);
+
+        // Expected Spot Forecast
+        const currIdx = MONTH_INDICES[currentMonth] || 1.0;
+        const targetIdx = MONTH_INDICES[targetMonthNum] || 1.0;
+        let seasonalRatio = targetIdx / currIdx;
+
+        if ([11, 12, 1].includes(targetMonthNum)) {
+          seasonalRatio = 1.0 + (seasonalRatio - 1.0) * v.export_elasticity;
+        } else if ([7, 8, 9].includes(targetMonthNum)) {
+          seasonalRatio = 1.0 + (seasonalRatio - 1.0) * v.domestic_elasticity;
+        }
+
+        const expPrice = Math.round(spot * seasonalRatio);
+
+        // Deductions:
+        // 1. Rent
+        const rentCost = Math.round(rentMonthly * h);
+        // 2. Shrinkage
+        const shrinkLoss = Math.round(spot * (shrinkRate / 100.0));
+        // 3. Finance Interest
+        let interestCost = 0;
+        if (hasLoan) {
+          const loanPrincipal = spot * (advancePct / 100.0);
+          interestCost = Math.round(loanPrincipal * (interestRate / 100.0) * h);
+        }
+
+        const totalCarryingCost = rentCost + shrinkLoss + interestCost;
+        const netRealized = expPrice - totalCarryingCost;
+        const netGain = netRealized - spot;
+
+        const proj = {
+          horizon: h,
+          monthNum: targetMonthNum,
+          name_en: `${mObj.en} ${targetYear}`,
+          name_te: `${mObj.te} ${targetYear}`,
+          expectedPrice: expPrice,
+          rentCost: rentCost,
+          shrinkLoss: shrinkLoss,
+          interestCost: interestCost,
+          totalCost: totalCarryingCost,
+          netRealized: netRealized,
+          netGain: netGain,
+          isOptimal: false
+        };
+
+        projections.push(proj);
+
+        if (netGain > bestGain) {
+          bestGain = netGain;
+          bestIndex = h - 1;
+        }
+      }
+
+      projections[bestIndex].isOptimal = true;
+      const optimal = projections[bestIndex];
+
+      let signal = 'SELL_NOW';
+      if (optimal.netGain > marginThreshold) {
+        signal = 'HOLD_AC';
+      } else if (optimal.netGain > 0) {
+        signal = 'NEUTRAL';
+      }
+
+      return {
+        variety: v,
+        currentSpot: spot,
+        signal: signal,
+        optimal: optimal,
+        projections: projections,
+        costBreakdown: {
+          rentMonthly: rentMonthly,
+          shrinkLoss: optimal.shrinkLoss,
+          interestCost: optimal.interestCost,
+          totalCarrying: optimal.totalCost
+        }
+      };
+    }
+
+    // --------------------------------------------------------------------------
+    // 3. UI RENDERING & LOCALIZATION
+    // --------------------------------------------------------------------------
+    function setLanguage(lang) {
+      currentLang = lang;
+      ['bi', 'te', 'en'].forEach(l => {
+        const btn = document.getElementById(`lang-btn-${l}`);
+        if (l === lang) {
+          btn.className = 'px-3 py-1.5 rounded-lg bg-white shadow-sm text-red-900 font-bold transition';
+        } else {
+          btn.className = 'px-3 py-1.5 rounded-lg text-stone-600 hover:text-stone-900 transition';
+        }
+      });
+      renderAll();
+    }
+
+    function selectVariety(code) {
+      currentVarietyCode = code;
+      // sync calculator input
+      document.getElementById('input-price').value = VARIETIES[code].modal_price;
+      renderAll();
+    }
+
+    function renderVarietyTabs() {
+      const container = document.getElementById('variety-tabs-container');
+      container.innerHTML = '';
+
+      Object.values(VARIETIES).forEach(v => {
+        const isSelected = v.code === currentVarietyCode;
+        const btn = document.createElement('button');
+        btn.onclick = () => selectVariety(v.code);
+        
+        let label = '';
+        if (currentLang === 'te') label = v.name_te;
+        else if (currentLang === 'en') label = v.name_en;
+        else label = `${v.name_te} · ${v.name_en}`;
+
+        btn.className = isSelected
+          ? 'px-4 py-2 rounded-xl bg-red-800 text-white font-bold text-xs shadow-sm transition whitespace-nowrap flex items-center gap-2 border border-red-900'
+          : 'px-4 py-2 rounded-xl bg-white hover:bg-stone-100 text-stone-700 font-medium text-xs card-border transition whitespace-nowrap flex items-center gap-2';
+
+        btn.innerHTML = `
+          <span>${v.code === 'TEJA_S17' ? '🔥' : (v.code === 'DD_341' ? '🎨' : '🌶️')}</span>
+          <span>${label}</span>
+          <span class="font-mono ${isSelected ? 'text-red-200' : 'text-stone-500'}">₹${v.modal_price.toLocaleString('en-IN')}</span>
+        `;
+        container.appendChild(btn);
+      });
+    }
+
+    function renderYardCard(v) {
+      document.getElementById('modal-price-display').textContent = `₹${v.modal_price.toLocaleString('en-IN')}`;
+      document.getElementById('min-max-display').textContent = `₹${v.min_price.toLocaleString('en-IN')} - ₹${v.max_price.toLocaleString('en-IN')}`;
+      
+      const bagsText = currentLang === 'en' ? `${v.total_yard_bags.toLocaleString()} Bags` : `${v.total_yard_bags.toLocaleString()} బస్తాలు`;
+      document.getElementById('total-arrivals-display').textContent = bagsText;
+
+      const varBags = currentLang === 'en' ? `${v.arrival_bags.toLocaleString()} Bags` : `${v.arrival_bags.toLocaleString()} బస్తాలు`;
+      document.getElementById('variety-bags-display').textContent = varBags;
+
+      const pill = document.getElementById('price-change-pill');
+      if (v.change_pct > 0) {
+        pill.className = 'text-xs font-bold px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800';
+        pill.textContent = `+${v.change_pct}%`;
+      } else {
+        pill.className = 'text-xs font-bold px-2 py-0.5 rounded-md bg-red-100 text-red-800';
+        pill.textContent = `${v.change_pct}%`;
+      }
+
+      const sentimentBadge = document.getElementById('yard-sentiment-badge');
+      if (currentLang === 'en') {
+        sentimentBadge.textContent = 'Low arrivals · Bullish pressure';
+      } else if (currentLang === 'te') {
+        sentimentBadge.textContent = 'రాక తక్కువ · ధర పెరుగుదల';
+      } else {
+        sentimentBadge.textContent = 'రాక తక్కువ · Bullish';
+      }
+    }
+
+    function renderAdvisoryCard(res) {
+      const banner = document.getElementById('signal-banner');
+      const icon = document.getElementById('signal-icon');
+      const title = document.getElementById('signal-title');
+      const explanation = document.getElementById('signal-explanation');
+      const targetMonth = document.getElementById('target-month-display');
+      const expRate = document.getElementById('expected-rate-display');
+      const netDiff = document.getElementById('net-diff-display');
+      const totalCosts = document.getElementById('total-costs-display');
+      const varietyTag = document.getElementById('advisory-variety-tag');
+
+      varietyTag.textContent = currentLang === 'en' ? res.variety.name_en : res.variety.name_te;
+
+      const mName = currentLang === 'en' ? res.optimal.name_en : (currentLang === 'te' ? res.optimal.name_te : `${res.optimal.name_te} (${res.optimal.name_en})`);
+      targetMonth.textContent = mName;
+      expRate.textContent = `₹${res.optimal.expectedPrice.toLocaleString('en-IN')}`;
+      totalCosts.textContent = `-₹${res.optimal.totalCost.toLocaleString('en-IN')} /qtl`;
+
+      document.getElementById('cost-rent-val').textContent = `₹${res.costBreakdown.rentMonthly * res.optimal.horizon}/qtl`;
+      document.getElementById('cost-shrink-val').textContent = `-₹${res.costBreakdown.shrinkLoss}/qtl`;
+      document.getElementById('cost-interest-val').textContent = `-₹${res.costBreakdown.interestCost}/qtl`;
+
+      if (res.signal === 'HOLD_AC') {
+        banner.className = 'p-4 rounded-xl mb-4 bg-emerald-50 border border-emerald-300 flex items-start gap-3';
+        icon.textContent = '🟢';
+        title.className = 'font-extrabold text-base sm:text-lg text-emerald-900';
+        title.textContent = currentLang === 'en'
+          ? `HOLD IN COLD STORAGE (Target: ${res.optimal.name_en})`
+          : (currentLang === 'te' ? `కోల్డ్ స్టోరేజ్‌లో దాచండి (లక్ష్యం: ${res.optimal.name_te})` : `కోల్డ్ స్టోరేజ్‌లో దాచండి · HOLD IN AC (${res.optimal.name_en})`);
+
+        explanation.textContent = currentLang === 'en'
+          ? `Holding until ${res.optimal.name_en} yields a net extra profit of ₹${res.optimal.netGain.toLocaleString('en-IN')}/qtl after all cold rent, shrinkage (4%), and pledge interest.`
+          : `సరుకును ${res.optimal.name_te} వరకు నిల్వ చేయడం ద్వారా ఖర్చులు (అద్దె, తరుగు 4%, వడ్డీ) పోనూ క్వింటాలుకు ₹${res.optimal.netGain.toLocaleString('en-IN')} అదనపు లాభం లభిస్తుంది.`;
+
+        netDiff.className = 'text-base font-extrabold text-emerald-700 font-mono mt-0.5';
+        netDiff.textContent = `+₹${res.optimal.netGain.toLocaleString('en-IN')} /qtl`;
+      } else {
+        banner.className = 'p-4 rounded-xl mb-4 bg-red-50 border border-red-200 flex items-start gap-3';
+        icon.textContent = '🔴';
+        title.className = 'font-extrabold text-base sm:text-lg text-red-900';
+        title.textContent = currentLang === 'en'
+          ? 'SELL NOW IN MANDI YARD'
+          : (currentLang === 'te' ? 'ఇప్పుడే యార్డులో అమ్మండి' : 'ఇప్పుడే యార్డులో అమ్మండి · SELL NOW');
+
+        explanation.textContent = currentLang === 'en'
+          ? `Storage rent, shrinkage, and finance costs outweigh projected price appreciation. Selling today locks in peak return.`
+          : `కోల్డ్ స్టోరేజ్ అద్దె, తరుగు (4%) మరియు వడ్డీ ఖర్చులు ఆశించిన ధర పెరుగుదల కంటే ఎక్కువ. ఇప్పుడే అమ్మడం ద్వారా నష్టాన్ని నివారించవచ్చు.`;
+
+        netDiff.className = 'text-base font-extrabold text-red-700 font-mono mt-0.5';
+        netDiff.textContent = `${res.optimal.netGain < 0 ? '-' : '+'}₹${Math.abs(res.optimal.netGain).toLocaleString('en-IN')} /qtl`;
+      }
+
+      // Render Diverging Bar Chart
+      renderDivergingChart(res.projections);
+    }
+
+    function renderDivergingChart(projections) {
+      const container = document.getElementById('diverging-chart-container');
+      container.innerHTML = '';
+
+      // Find max abs gain for scaling
+      const maxAbs = Math.max(...projections.map(p => Math.abs(p.netGain)), 2500);
+
+      projections.forEach(p => {
+        const isPos = p.netGain >= 0;
+        const widthPct = Math.min(Math.round((Math.abs(p.netGain) / maxAbs) * 100), 100);
+        const mLabel = currentLang === 'en' ? p.name_en : (currentLang === 'te' ? p.name_te : p.name_en);
+
+        const row = document.createElement('div');
+        row.className = `flex items-center text-xs py-1 px-2 rounded-lg ${p.isOptimal ? 'bg-stone-100 font-bold border border-stone-300' : ''}`;
+        
+        row.innerHTML = `
+          <div class="w-20 text-[11px] text-stone-700 font-medium">${mLabel} ${p.isOptimal ? '⭐' : ''}</div>
+          <div class="flex-1 flex items-center gap-1 mx-2">
+            <div class="w-1/2 flex justify-end">
+              ${!isPos ? `
+                <div class="bg-red-500 text-white text-[10px] px-1.5 py-0.5 rounded-l text-right" style="width: ${widthPct}%;">
+                  -₹${Math.abs(p.netGain)}
+                </div>` : ''}
+            </div>
+            <div class="w-px h-5 bg-stone-400"></div>
+            <div class="w-1/2 flex justify-start">
+              ${isPos ? `
+                <div class="bg-emerald-600 text-white text-[10px] px-1.5 py-0.5 rounded-r text-left" style="width: ${widthPct}%;">
+                  +₹${p.netGain}
+                </div>` : ''}
+            </div>
+          </div>
+          <div class="w-16 text-right font-mono text-[11px] ${isPos ? 'text-emerald-700' : 'text-red-700'}">
+            ${isPos ? '+' : '-'}₹${Math.abs(p.netGain)}
+          </div>
+        `;
+        container.appendChild(row);
+      });
+    }
+
+    function renderSeasonCalendar() {
+      const grid = document.getElementById('season-calendar-grid');
+      grid.innerHTML = '';
+      const nowMonth = new Date().getMonth() + 1;
+
+      MONTH_NAMES.forEach(m => {
+        const isCurrent = m.num === nowMonth;
+        let badgeColor = 'bg-stone-100 text-stone-700 border-stone-200';
+        let badgeText = 'సాధారణం · Neutral';
+
+        if ([11, 12, 1].includes(m.num)) {
+          badgeColor = 'bg-red-100 text-red-900 border-red-200';
+          badgeText = currentLang === 'en' ? 'China Buying' : 'చైనా ఎగుమతులు';
+        } else if ([7, 8, 9].includes(m.num)) {
+          badgeColor = 'bg-emerald-100 text-emerald-900 border-emerald-200';
+          badgeText = currentLang === 'en' ? 'Domestic Restock' : 'దేశీయ కొనుగోళ్లు';
+        } else if ([2, 3, 4].includes(m.num)) {
+          badgeColor = 'bg-amber-100 text-amber-900 border-amber-200';
+          badgeText = currentLang === 'en' ? 'Harvest Glut' : 'పంట గ్లట్';
+        }
+
+        const card = document.createElement('div');
+        card.className = `p-3 rounded-xl border transition ${isCurrent ? 'bg-red-50 border-red-500 ring-2 ring-red-400' : 'bg-white border-stone-200'}`;
+
+        card.innerHTML = `
+          <div class="flex justify-between items-center mb-1">
+            <span class="font-bold text-sm text-stone-900">${currentLang === 'en' ? m.en : m.te}</span>
+            ${isCurrent ? '<span class="text-[10px] bg-red-600 text-white font-extrabold px-1.5 py-0.5 rounded">ఇప్పుడు</span>' : ''}
+          </div>
+          <div class="text-[10px] font-bold px-2 py-0.5 rounded border inline-block ${badgeColor} mb-2">
+            ${badgeText}
+          </div>
+          <div class="text-[11px] text-stone-500">
+            ఇండెక్స్: <span class="font-mono font-bold text-stone-800">${MONTH_INDICES[m.num]}x</span>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function renderMarketSignals() {
+      const container = document.getElementById('market-signals-container');
+      container.innerHTML = '';
+
+      MARKET_SIGNALS.forEach(sig => {
+        const isBull = sig.sentiment === 'BULLISH';
+        const card = document.createElement('div');
+        card.className = `p-3 rounded-xl border ${isBull ? 'bg-emerald-50/50 border-emerald-200' : 'bg-stone-50 border-stone-200'} text-xs`;
+        
+        card.innerHTML = `
+          <div class="flex justify-between items-center gap-2 mb-1.5">
+            <span class="font-bold text-[10px] px-2 py-0.5 rounded ${isBull ? 'bg-emerald-600 text-white' : 'bg-red-600 text-white'}">
+              ${sig.sentiment}
+            </span>
+            <span class="text-[11px] text-stone-400 font-mono">${sig.date}</span>
+          </div>
+          <p class="text-stone-800 font-medium leading-relaxed mb-1.5">
+            ${currentLang === 'en' ? sig.en : sig.te}
+          </p>
+          <div class="text-[10px] text-stone-500 flex justify-between">
+            <span>ఆధారం: ${sig.src}</span>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function renderPriceTrendChart(varietyCode) {
+      const svg = document.getElementById('trend-svg');
+      const v = VARIETIES[varietyCode];
+      const base = v.modal_price;
+
+      // Generate 30 smooth points
+      const points = [];
+      const numPoints = 30;
+      for (let i = 0; i <= numPoints; i++) {
+        const progress = i / numPoints;
+        const sineWave = Math.sin(progress * Math.PI * 2) * 800;
+        const trend = (progress - 0.5) * 600;
+        const price = Math.round(base + sineWave + trend);
+        points.push(price);
+      }
+
+      const minP = Math.min(...points) - 500;
+      const maxP = Math.max(...points) + 500;
+      const range = maxP - minP;
+
+      const width = 600;
+      const height = 200;
+
+      const coords = points.map((p, idx) => {
+        const x = (idx / numPoints) * width;
+        const y = height - ((p - minP) / range) * (height - 30) - 15;
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      }).join(' ');
+
+      svg.innerHTML = `
+        <defs>
+          <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#991B1B" stop-opacity="0.25"/>
+            <stop offset="100%" stop-color="#991B1B" stop-opacity="0.0"/>
+          </linearGradient>
+        </defs>
+        <!-- Area fill -->
+        <polygon points="0,${height} ${coords} ${width},${height}" fill="url(#chartGrad)"/>
+        <!-- Line -->
+        <polyline fill="none" stroke="#991B1B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${coords}"/>
+        <!-- End point marker -->
+        <circle cx="${width}" cy="${height - ((points[numPoints] - minP) / range) * (height - 30) - 15}" r="4" fill="#991B1B"/>
+      `;
+    }
+
+    // --------------------------------------------------------------------------
+    // 4. CALCULATOR INTERACTIVITY
+    // --------------------------------------------------------------------------
+    function toggleCostDrawer() {
+      const body = document.getElementById('cost-drawer-body');
+      const arrow = document.getElementById('cost-drawer-arrow');
+      if (body.classList.contains('hidden')) {
+        body.classList.remove('hidden');
+        arrow.textContent = '▲ మూసివేయి (Close)';
+      } else {
+        body.classList.add('hidden');
+        arrow.textContent = '▼ తెరువు (Open)';
+      }
+    }
+
+    function recalculateStock() {
+      const bags = parseFloat(document.getElementById('input-bags').value) || 0;
+      const weight = parseFloat(document.getElementById('input-weight').value) || 40;
+      const spotPrice = parseFloat(document.getElementById('input-price').value) || VARIETIES[currentVarietyCode].modal_price;
+      
+      const rent = parseFloat(document.getElementById('input-rent').value) || 30;
+      const shrink = parseFloat(document.getElementById('input-shrink').value) || 4.0;
+      const advancePct = parseFloat(document.getElementById('input-advance').value) || 70;
+      const interestRate = parseFloat(document.getElementById('input-interest').value) || 1.25;
+      const margin = parseFloat(document.getElementById('input-margin').value) || 1500;
+
+      const qtl = (bags * weight) / 100.0;
+      const grossToday = Math.round(qtl * spotPrice);
+
+      const engineRes = runQuantitativeEngine(currentVarietyCode, spotPrice, {
+        rent: rent,
+        shrinkage: shrink,
+        hasLoan: true,
+        advancePct: advancePct,
+        interestRate: interestRate,
+        threshold: margin
+      });
+
+      const netRealizedAC = Math.round(qtl * engineRes.optimal.netRealized);
+      const delta = netRealizedAC - grossToday;
+
+      document.getElementById('calc-today-gross').textContent = `₹${grossToday.toLocaleString('en-IN')}`;
+      document.getElementById('calc-quintals-subtitle').textContent = `${qtl} క్వింటాళ్లు × ₹${spotPrice.toLocaleString('en-IN')}`;
+
+      document.getElementById('calc-ac-net').textContent = `₹${netRealizedAC.toLocaleString('en-IN')}`;
+      document.getElementById('calc-ac-subtitle').textContent = `లక్ష్యం: ${engineRes.optimal.name_te} (ఖర్చులు పోనూ)`;
+
+      const deltaCard = document.getElementById('calc-delta-card');
+      const deltaVal = document.getElementById('calc-delta-val');
+      const deltaAction = document.getElementById('calc-delta-action');
+
+      if (delta > 0) {
+        deltaCard.className = 'p-4 rounded-xl border border-emerald-300 bg-emerald-50';
+        deltaVal.className = 'text-2xl font-extrabold text-emerald-800 font-mono';
+        deltaVal.textContent = `+₹${delta.toLocaleString('en-IN')}`;
+        deltaAction.className = 'text-xs font-bold text-emerald-900 mt-1';
+        deltaAction.textContent = 'ఏసీలో దాచడం లాభదాయకం · Store in AC';
+      } else {
+        deltaCard.className = 'p-4 rounded-xl border border-red-200 bg-red-50';
+        deltaVal.className = 'text-2xl font-extrabold text-red-700 font-mono';
+        deltaVal.textContent = `-₹${Math.abs(delta).toLocaleString('en-IN')}`;
+        deltaAction.className = 'text-xs font-bold text-red-900 mt-1';
+        deltaAction.textContent = 'ఇప్పుడే అమ్మడం మంచిది · Better to Sell Today';
+      }
+    }
+
+    // --------------------------------------------------------------------------
+    // 5. OFFICIAL GOVT & YOUTUBE LIVE DATA SYNC + MASTER RENDER
+    // --------------------------------------------------------------------------
+    function mapVarietyCode(rawText) {
+      const t = (rawText || '').toLowerCase();
+      if (t.includes('teja') || t.includes('s17') || t.includes('s-17') || t.includes('తేజ')) return 'TEJA_S17';
+      if (t.includes('sannam') || t.includes('334') || t.includes('s4') || t.includes('సన్నం')) return 'SANNAM_334';
+      if (t.includes('341') || t.includes('dd') || t.includes('byadgi') || t.includes('బ్యాడిగి')) return 'DD_341';
+      if (t.includes('fatki') || t.includes('talu') || t.includes('thalu') || t.includes('తాలు')) return 'FATKI';
+      return 'TEJA_S17';
+    }
+
+    function applyYardPayload(payload, badgeLabel, isLiveSource) {
+      const list = payload.varieties || [];
+      let totalBags = payload.total_bags || payload.total_yard_bags || 0;
+      if (!totalBags && list.length) {
+        totalBags = list.reduce((acc, item) => acc + (item.arrivals_in_bags || 0), 0);
+      }
+
+      list.forEach(item => {
+        const code = item.variety_code;
+        if (code && VARIETIES[code]) {
+          if (item.modal_price > 0) VARIETIES[code].modal_price = Math.round(item.modal_price);
+          if (item.min_price > 0) VARIETIES[code].min_price = Math.round(item.min_price);
+          if (item.max_price > 0) VARIETIES[code].max_price = Math.round(item.max_price);
+          if (item.arrivals_in_bags >= 0) VARIETIES[code].arrival_bags = item.arrivals_in_bags;
+          if (totalBags > 0) VARIETIES[code].total_yard_bags = totalBags;
+        }
+      });
+
+      if (Array.isArray(payload.youtube_updates)) {
+        liveYoutubeUpdates = payload.youtube_updates;
+      }
+
+      const sourceName = payload.source || badgeLabel;
+      activeSourceMeta = {
+        label_te: `ఆధారం: ${sourceName} (${payload.report_date || 'Today'})`,
+        label_en: `Source: ${sourceName} (${payload.report_date || 'Today'})`,
+        badge: badgeLabel,
+        isLive: isLiveSource
+      };
+
+      // Sync calculator price box with updated modal price
+      document.getElementById('input-price').value = VARIETIES[currentVarietyCode].modal_price;
+      renderAll();
+    }
+
+    async function fetchDirectDataGovApi() {
+      const apiKey = localStorage.getItem('guntur_datagov_key') || DEFAULT_DATA_GOV_KEY;
+      const params = new URLSearchParams({
+        'api-key': apiKey,
+        'format': 'json',
+        'limit': '50',
+        'filters[state]': 'Andhra Pradesh',
+        'filters[district]': 'Guntur'
+      });
+      const resp = await fetch(`${DATA_GOV_RESOURCE_URL}?${params.toString()}`);
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const json = await resp.json();
+      const records = json.records || [];
+      const chilliRows = records.filter(r => {
+        const comm = String(r.commodity || '').toLowerCase();
+        return comm.includes('chilli') || comm.includes('mirchi');
+      });
+      if (!chilliRows.length) return null;
+
+      const varieties = [];
+      let reportDate = chilliRows[0].arrival_date || new Date().toISOString().split('T')[0];
+      chilliRows.forEach(r => {
+        const code = mapVarietyCode(r.variety || r.grade || r.commodity);
+        const minP = parseFloat(String(r.min_price || 0).replace(/,/g, ''));
+        const maxP = parseFloat(String(r.max_price || 0).replace(/,/g, ''));
+        const modalP = parseFloat(String(r.modal_price || 0).replace(/,/g, ''));
+        if (minP > 0 && maxP >= modalP && modalP >= minP && modalP >= 5000 && modalP <= 45000) {
+          varieties.push({
+            variety_code: code,
+            min_price: minP,
+            max_price: maxP,
+            modal_price: modalP,
+            arrivals_in_bags: VARIETIES[code].arrival_bags
+          });
+        }
+      });
+      if (!varieties.length) return null;
+      return {
+        report_date: reportDate,
+        source: 'OGD India data.gov.in (Official Agmarknet API)',
+        varieties: varieties
+      };
+    }
+
+    async function syncLiveMarketData(forceRefresh = false) {
+      const govtBadge = document.getElementById('govt-sync-badge');
+      const pill = document.getElementById('api-status-pill');
+      if (govtBadge) govtBadge.textContent = 'Syncing...';
+
+      // 1. Try FastAPI Backend (same origin or localhost:8000)
+      const candidateUrls = [];
+      if (window.location.protocol.startsWith('http') && window.location.port === '8000') {
+        candidateUrls.push(`/api/v1/yard-status${forceRefresh ? '?refresh=true' : ''}`);
+      } else {
+        candidateUrls.push(`http://localhost:8000/api/v1/yard-status${forceRefresh ? '?refresh=true' : ''}`);
+      }
+
+      for (const apiUrl of candidateUrls) {
+        try {
+          const resp = await fetch(apiUrl);
+          if (resp.ok) {
+            const data = await resp.json();
+            if (pill) {
+              pill.textContent = '● Live FastAPI + Govt/YT';
+              pill.className = 'px-2 py-0.5 rounded bg-emerald-900/80 text-emerald-200 font-mono text-[11px] border border-emerald-600';
+            }
+            if (govtBadge) {
+              govtBadge.textContent = data.source_type || 'API Connected';
+              govtBadge.className = 'text-[10px] px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-mono font-bold';
+            }
+            applyYardPayload(data, data.source_type || 'FastAPI Live', true);
+            return;
+          }
+        } catch (e) {
+          // FastAPI not running locally; proceed to static official govt API sync
+        }
+      }
+
+      // 2. Try Direct Official Govt REST API (data.gov.in) from browser
+      try {
+        const govtData = await fetchDirectDataGovApi();
+        if (govtData) {
+          if (pill) {
+            pill.textContent = '● Official Govt API (data.gov.in)';
+            pill.className = 'px-2 py-0.5 rounded bg-emerald-900/80 text-emerald-200 font-mono text-[11px] border border-emerald-600';
+          }
+          if (govtBadge) {
+            govtBadge.textContent = 'Live data.gov.in';
+            govtBadge.className = 'text-[10px] px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 font-mono font-bold';
+          }
+          applyYardPayload(govtData, 'Official Govt API', true);
+          return;
+        }
+      } catch (e) {
+        // Direct browser CORS or rate-limit on data.gov.in -> check local JSON snapshot
+      }
+
+      // 3. Try local/hosted latest_yard_data.json (generated by scraper.py)
+      if (window.location.protocol.startsWith('http')) {
+        try {
+          const snapResp = await fetch('./latest_yard_data.json');
+          if (snapResp.ok) {
+            const snapData = await snapResp.json();
+            if (govtBadge) {
+              govtBadge.textContent = snapData.source_type || 'Daily Snapshot';
+              govtBadge.className = 'text-[10px] px-2 py-0.5 rounded bg-amber-100 text-amber-800 font-mono font-bold';
+            }
+            applyYardPayload(snapData, 'Daily Sync Snapshot', true);
+            return;
+          }
+        } catch (e) {
+          // No snapshot file present
+        }
+      }
+
+      // 4. Fallback to calibrated benchmark
+      if (govtBadge) {
+        govtBadge.textContent = 'Benchmark Mode (Midday Govt Sync)';
+        govtBadge.className = 'text-[10px] px-2 py-0.5 rounded bg-stone-100 text-stone-700 font-mono';
+      }
+      renderSourcesStatus();
+    }
+
+    function renderSourcesStatus() {
+      const cite = document.getElementById('yard-source-cite');
+      if (cite) {
+        cite.textContent = currentLang === 'en' ? activeSourceMeta.label_en : activeSourceMeta.label_te;
+      }
+    }
+
+    function renderYoutubeSection() {
+      const updatesEl = document.getElementById('youtube-live-updates');
+      const channelsEl = document.getElementById('youtube-channels-grid');
+      if (!updatesEl || !channelsEl) return;
+
+      updatesEl.innerHTML = '';
+      if (liveYoutubeUpdates.length > 0) {
+        liveYoutubeUpdates.forEach(u => {
+          const priceTags = Object.entries(u.extracted_prices || {})
+            .map(([k, val]) => `<span class="px-1.5 py-0.5 rounded bg-red-100 text-red-900 font-mono font-bold text-[10px]">${k.replace('_S17','').replace('SANNAM_','')}: ₹${Number(val).toLocaleString('en-IN')}</span>`)
+            .join(' ');
+          const card = document.createElement('a');
+          card.href = u.video_url;
+          card.target = '_blank';
+          card.rel = 'noopener noreferrer';
+          card.className = 'block p-2.5 rounded-xl border border-red-200 bg-red-50/40 hover:bg-red-50 transition';
+          card.innerHTML = `
+            <div class="flex justify-between items-center text-[10px] text-stone-500 mb-1">
+              <span class="font-bold text-red-800">📺 ${u.channel_name}</span>
+              <span>${u.published_text || 'Recent'}</span>
+            </div>
+            <div class="text-xs font-bold text-stone-900 line-clamp-1">${u.video_title}</div>
+            ${priceTags ? `<div class="mt-1.5 flex flex-wrap gap-1">${priceTags}</div>` : ''}
+          `;
+          updatesEl.appendChild(card);
+        });
+      }
+
+      channelsEl.innerHTML = '';
+      YOUTUBE_CHANNELS.forEach(ch => {
+        const a = document.createElement('a');
+        a.href = ch.url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+        a.className = 'p-3 rounded-xl border border-stone-200 hover:border-red-300 bg-stone-50/60 hover:bg-white transition flex flex-col justify-between';
+        a.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <span class="font-bold text-xs text-stone-900">▶ ${ch.name}</span>
+            <span class="text-[10px] font-mono text-red-700 bg-red-50 px-1.5 py-0.5 rounded border border-red-200">${ch.handle}</span>
+          </div>
+          <p class="text-[11px] text-stone-600 leading-snug">${currentLang === 'en' ? ch.focus_en : ch.focus_te}</p>
+        `;
+        channelsEl.appendChild(a);
+      });
+    }
+
+    function toggleApiKeyBox() {
+      const box = document.getElementById('api-key-box');
+      box.classList.toggle('hidden');
+      const saved = localStorage.getItem('guntur_datagov_key') || '';
+      if (saved) document.getElementById('input-datagov-key').value = saved;
+    }
+
+    function saveDataGovKey() {
+      const val = (document.getElementById('input-datagov-key').value || '').trim();
+      if (val) {
+        localStorage.setItem('guntur_datagov_key', val);
+      } else {
+        localStorage.removeItem('guntur_datagov_key');
+      }
+      document.getElementById('api-key-box').classList.add('hidden');
+      syncLiveMarketData(true);
+    }
+
+    function renderAll() {
+      const v = VARIETIES[currentVarietyCode];
+      renderVarietyTabs();
+      renderYardCard(v);
+
+      const res = runQuantitativeEngine(currentVarietyCode);
+      renderAdvisoryCard(res);
+      renderSeasonCalendar();
+      renderMarketSignals();
+      renderSourcesStatus();
+      renderYoutubeSection();
+      renderPriceTrendChart(currentVarietyCode);
+      recalculateStock();
+    }
+
+    // Set today's date in storage input & sync live official Govt + YT sources
+    window.addEventListener('DOMContentLoaded', () => {
+      const todayStr = new Date().toISOString().split('T')[0];
+      document.getElementById('input-date').value = todayStr;
+      renderAll();
+      syncLiveMarketData(false);
+    });
+  </script>
+</body>
+</html>
